@@ -5,7 +5,7 @@
 </p>
 
 # Naming cheatsheet
-lol lol
+lol lol loooooool
 - [English language](#english-language)
 - [Naming convention](#naming-convention)
 - [S-I-D](#s-i-d)
