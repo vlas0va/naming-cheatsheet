@@ -5,7 +5,7 @@
 </p>
 
 # Naming cheatsheet
-aboba abobaaaa
+aboba abobaaaa aboba
 - [English language](#english-language)
 - [Naming convention](#naming-convention)
 - [S-I-D](#s-i-d)
