@@ -7,6 +7,7 @@
 # Naming cheatsheet
 lol lol loooooool
 первое изм
+второе
 - [English language](#english-language)
 - [Naming convention](#naming-convention)
 - [S-I-D](#s-i-d)
